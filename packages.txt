@@ -16,7 +16,7 @@ tealdeer
 fastfetch
 tmux
 lazygit
-delta
+git-delta
 direnv
 just
 
