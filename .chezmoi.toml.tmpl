@@ -1,0 +1,11 @@
+# chezmoi config template — [data] feeds every *.tmpl in the repo.
+# promptStringOnce persists answers to chezmoi's own config
+# (~/.config/chezmoi/chezmoi.toml), not to this file. Distro detection lives
+# in the run_once scripts, so templates stay machine-agnostic.
+
+{{- $gitName := promptStringOnce . "gitName" "Git username" -}}
+{{- $gitEmail := promptStringOnce . "gitEmail" "Git email" -}}
+
+[data]
+	gitName = {{ $gitName | quote }}
+	gitEmail = {{ $gitEmail | quote }}

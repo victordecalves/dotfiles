@@ -1,0 +1,6 @@
+# rendered from .chezmoi.toml.tmpl — holds personal identity data, never commit
+.chezmoi.toml
+
+# OS junk
+.DS_Store
+Thumbs.db

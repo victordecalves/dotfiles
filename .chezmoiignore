@@ -1,0 +1,7 @@
+# Repo meta — never lands in $HOME
+README.md
+docs/
+LICENSE
+.gitignore
+.gitattributes
+packages.txt

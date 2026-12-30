@@ -1,0 +1,45 @@
+# Canonical dev stack — distro-neutral names, translated per package manager
+# by run_once_install-packages.sh. One per line; # comments and blanks ignored.
+# Names match Arch where possible (reference install).
+
+# shell, prompt, navigation
+fish
+starship
+zoxide
+fzf
+ripgrep
+fd
+bat
+eza
+jq
+tealdeer
+fastfetch
+tmux
+lazygit
+delta
+direnv
+just
+
+# editors + VCS
+zed
+git
+github-cli
+gnupg
+
+# languages + toolchains
+python
+python-pip
+uv
+nodejs
+rustup
+base-devel
+
+# services + misc
+docker
+docker-compose
+openssh
+pandoc
+neovim
+
+# dotfiles tooling
+chezmoi

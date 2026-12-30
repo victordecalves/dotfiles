@@ -1,0 +1,3 @@
+# Everything in this repo is consumed on Linux — keep LF
+# everywhere, even when the repo is cloned/checked out on Windows.
+* text=auto eol=lf
